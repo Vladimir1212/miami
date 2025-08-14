@@ -1,0 +1,319 @@
+/*
+    Общие стили для всего сайта
+    Используем Flexbox для создания адаптивного и гибкого макета
+*/
+
+/*
+    Сброс стандартных стилей и установка базовых шрифтов
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f5f7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/*
+    Стили для шапки (header)
+*/
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 1rem 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.main-nav a:hover {
+    color: #000;
+}
+
+/*
+    Стили для основного содержимого (main)
+*/
+.main-content {
+    flex: 1;
+    display: flex;
+    gap: 30px;
+    padding: 30px 0;
+}
+
+.main-heading {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    width: 100%;
+}
+
+/*
+    Стили для карточек профилей
+*/
+.profile-section {
+    flex: 1;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.profile-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.profile-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+}
+
+.profile-info {
+    padding: 15px;
+}
+
+.profile-name {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.profile-location,
+.profile-category,
+.profile-date {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+/*
+    Стили для боковой панели (регионы, категории)
+*/
+.sidebar-section {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.sidebar-nav {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.sidebar-heading {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.region-list,
+.category-list {
+    list-style: none;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 8px 0;
+    color: #555;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+}
+
+.sidebar-link:hover {
+    color: #000;
+}
+
+/*
+    Стили для "хлебных крошек"
+*/
+.breadcrumb {
+    padding: 15px 0;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #555;
+}
+
+.breadcrumb span {
+    color: #333;
+    font-weight: bold;
+}
+
+/*
+    Стили для страницы отдельного профиля (post-detail)
+*/
+.post-detail {
+    flex: 1;
+}
+
+.post-content {
+    display: flex;
+    gap: 30px;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.post-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1;
+}
+
+.post-photo {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.post-meta {
+    flex: 1;
+}
+
+.post-title {
+    font-size: 1.75rem;
+    margin-bottom: 10px;
+}
+
+.post-location,
+.post-category {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.post-description {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.contact-heading {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.contact-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.contact-button:hover {
+    background-color: #0056b3;
+}
+
+/*
+    Стили для подвала (footer)
+*/
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+/*
+    Медиа-запросы для адаптивной вёрстки
+*/
+
+/* Для планшетов */
+@media (max-width: 992px) {
+    .main-content {
+        flex-direction: column;
+    }
+
+    .sidebar-section {
+        width: 100%;
+    }
+}
+
+/* Для мобильных устройств */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-nav {
+        margin-top: 10px;
+    }
+
+    .main-nav a {
+        margin: 0 10px;
+    }
+
+    .post-content {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
